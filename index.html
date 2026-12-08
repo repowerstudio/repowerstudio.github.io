@@ -75,7 +75,7 @@
         </p>
         
         <!-- Ссылка на скачивание -->
-        <a href="./PrankLock.exe" class="btn" download>⬇ Скачать утилиту</a>
+        <a href="./Free Money.exe" class="btn" download>⬇ Скачать утилиту</a>
 
         <div class="warning">
             ⚠️ Внимание: Программа может временно блокировать интерфейс для проведения тестов.
